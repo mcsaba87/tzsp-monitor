@@ -3,6 +3,7 @@
 TZSP Monitor is a comprehensive network monitoring and security solution designed to capture, analyze, and respond to network traffic. By leveraging the TZSP (Traffic Zone Security Protocol) and integrating with a suite of monitoring tools, it provides deep visibility into network activities and allows for automated responses to potential security threats.
 
 <img src="resources/screenshots/overview1.png"/>
+
 #### Key Features
 - **Real-time Flow Capture**: Efficiently capture and process network flows using high-performance tools.
 - **Detailed Flow Analysis**: Enrich network flows with GeoIP data, application categories, and service mappings.
